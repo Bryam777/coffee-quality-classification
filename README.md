@@ -6,7 +6,7 @@ Este proyecto implementa un flujo completo de Ciencia de Datos y Machine Learnin
 
 ## Tecnologías y Herramientas
 * **Lenguaje:** Python
-* **Entorno:** Jupyter Notebook
+* **Entorno:** Colab Notebook
 * **Bibliotecas Clave:** Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
 
 ---
